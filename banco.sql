@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS desafio_db;
+USE desafio_db;
+
+CREATE TABLE IF NOT EXISTS clientes (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(50),
+    idade INT
+);
